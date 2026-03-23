@@ -76,7 +76,13 @@ The Power BI dashboard includes:
 
 ## 📷 Dashboard Preview
 
-*(Add your dashboard screenshot here)*
+<img src="Screenshot 2026-03-23 131346.png" width="700">
+
+<img src="Screenshot 2026-03-23 131414.png" width="700">
+
+<img src="Screenshot 2026-03-23 131525.png" width="700">
+
+<img src="Screenshot 2026-03-23 131554.png" width="700">
 
 
 
